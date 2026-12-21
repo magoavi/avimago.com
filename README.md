@@ -12,11 +12,12 @@ commit, and GitHub Pages serves it.
 |---|---|
 | `/` | `index.html` |
 | `/suprstrk/` | `suprstrk/index.html` |
+| `/suprstrk/privacy/` | `suprstrk/privacy/index.html` |
 | `/company/` | `company/index.html` |
 | `/privacy/` | `privacy/index.html` |
 | anything else | `404.html` |
 
-The header and footer are repeated in each page. A change to either has to be made in all five.
+The header and footer are repeated in each page. A change to either has to be made in all six.
 
 ## What is where
 
@@ -46,6 +47,12 @@ in Safari 27.1), the spine moves onto it and the gutter widens when the device i
 
 The site sets no cookies, stores nothing in the browser and loads nothing from other servers. If
 that changes, `privacy/index.html` has to change with it.
+
+`suprstrk/privacy/index.html` is the app's privacy policy, and it is a promise to the people who
+use the app. It has to say what the app does: what it reads, what a report sends, what the
+relay keeps, and what a server of ours stores. When any of that changes in the app's
+repository, this page changes first, with a new date. Parts that describe what is not built
+yet carry the line "Not in the app yet"; take the line off when the part ships.
 
 ## The suprstrk cards
 
