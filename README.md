@@ -13,11 +13,12 @@ commit, and GitHub Pages serves it.
 | `/` | `index.html` |
 | `/suprstrk/` | `suprstrk/index.html` |
 | `/suprstrk/privacy/` | `suprstrk/privacy/index.html` |
+| `/suprstrk/terms/` | `suprstrk/terms/index.html` |
 | `/company/` | `company/index.html` |
 | `/privacy/` | `privacy/index.html` |
 | anything else | `404.html` |
 
-The header and footer are repeated in each page. A change to either has to be made in all six.
+The header and footer are repeated in each page. A change to either has to be made in all seven.
 
 ## What is where
 
@@ -53,6 +54,10 @@ use the app. It has to say what the app does: what it reads, what a report sends
 relay keeps, and what a server of ours stores. When any of that changes in the app's
 repository, this page changes first, with a new date. Parts that describe what is not built
 yet carry the line "Not in the app yet"; take the line off when the part ships.
+
+`suprstrk/terms/index.html` is the app's terms. People agree to them in the app, on the terms and
+permissions screen, and the app records which version they agreed to. So a change to the terms
+takes a new date here and a new version in the app, which then asks again.
 
 ## The suprstrk cards
 
